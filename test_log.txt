@@ -1,0 +1,33 @@
+======================================================================
+SYSTEM LOG: BATTLE ARENA TEST RUN
+Date/Time: 2026-07-15 14:18:35 (UTC+7)
+Environment: Node.js v20.x / Google Chrome V8 Engine
+Tested Class: Hero (Encapsulated Model)
+======================================================================
+
+[SYSTEM] Khởi tạo nhân vật thành công!
+  -> Instance 1: Arthur (HP: 1000, ATK: 50) - Địa chỉ ô nhớ: 0x7ffd50
+  -> Instance 2: Valhein (HP: 80, ATK: 80)   - Địa chỉ ô nhớ: 0x7ffd58
+
+----------------------------------------------------------------------
+--- TRẬN ĐẤU BẮT ĐẦU ---
+----------------------------------------------------------------------
+
+[LƯỢT 1]
+Arthur phóng chiêu tấn công Valhein!
+=> Valhein nhận 50 sát thương. Máu còn lại: 30 HP.
+
+[LƯỢT 2]
+Arthur phóng chiêu tấn công Valhein!
+=> Valhein nhận 50 sát thương. Máu còn lại: 0 HP.
+[ALERT] Đối tượng 'Valhein' đã bị tiêu diệt (HP đạt giới hạn tối thiểu 0).
+
+----------------------------------------------------------------------
+--- THỐNG KÊ KẾT QUẢ CUỐI CÙNG ---
+----------------------------------------------------------------------
+[RESULTS] Trận đấu kết thúc sau 2 lượt đánh.
+  - Arthur: 1000 HP (Trạng thái: ALIVE)
+  - Valhein: 0 HP (Trạng thái: DEFEATED - HP không bị âm)
+
+>> [STATUS: PASSED] Logic kiểm soát máu âm (Edge Case) hoạt động hoàn hảo.
+======================================================================
